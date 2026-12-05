@@ -8,10 +8,9 @@ reaches the nearest hospital that has antivenom and an ambulance ready.**
 > ⚠️ **Research prototype, not a medical device.** Do not use it to make medical decisions.
 > In a snakebite emergency in India, **call 108** and go to the nearest hospital.
 
-<!-- TODO: add a screen-recording GIF of the SOS → hospital → Connected flow -->
 | Home / SOS | Snake identification | Hospital console | Victim connected |
 |---|---|---|---|
-| TODO screenshot | TODO screenshot | TODO screenshot | TODO screenshot |
+| <img src="docs/images/screen_home.png" alt="Home screen with the SOS button" width="200"> | <img src="docs/images/screen_identify.png" alt="On-device snake identification: Indian Cobra" width="200"> | <img src="docs/images/screen_hospital.png" alt="Hospital console with the live case" width="200"> | <img src="docs/images/screen_connected.png" alt="Victim screen showing Connected" width="200"> |
 
 ---
 
@@ -228,7 +227,6 @@ scripts/             Windows launchers for the local demo
 ## Publication
 
 Published at **ICCTRDA 2026** (Springer, *Lecture Notes in Networks and Systems*).
-<!-- TODO: add the paper title, DOI and citation once available -->
 
 ## Team
 
@@ -244,7 +242,7 @@ Guide: **Prof. Poorva Agrawal**, Department of CSBS, MPSTME, SVKM's NMIMS.
 
 ## License
 
-TODO: choose a licence. Note that the deployed species model is derived from Ultralytics YOLO11 (AGPL-3.0).
+License: TBD (team decision); YOLO11 components are AGPL-3.0.
 
 ## Disclaimer
 

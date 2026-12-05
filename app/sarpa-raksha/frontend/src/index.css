@@ -267,3 +267,4 @@ h1,h2,h3,.brand b{color:var(--paper)}
 .alertedlist .arow:first-of-type{border-top:none}
 .alertedlist .arow.me{font-weight:700;color:#fff}
 .modelbar{margin:12px 0;padding:10px 12px;border:1px solid #2f6a45;border-radius:10px;background:#0d2f22;font-size:11px;color:#9fe0b5}.modelbar .mbtxt{display:flex;justify-content:space-between;gap:8px;margin-bottom:7px}.modelbar b{font:10px 'IBM Plex Mono';white-space:nowrap}.mbtrack{height:5px;border-radius:5px;background:#173339;overflow:hidden}.mbtrack i{display:block;height:100%;background:#4CAF50;transition:width .2s}.modelbar.err{border-color:#674239;background:#342c29;color:#ffb199}
+.rcall small{display:block;font-size:9px;font-weight:400;opacity:.8;text-align:center;margin-top:2px}
