@@ -1,8 +1,8 @@
 # SnakeGuard — GPU Retraining Kit (species, 15 classes)
 
 > **Status:** this notebook trains an EfficientNetV2-S species model. Its export is published as
-> `species_effnetv2s.onnx` on [Hugging Face](https://huggingface.co/niketKorgaonkar/sarpa-raksha-models), but its
-> accuracy was not recorded, so the app does **not** use it. The deployed species model is **YOLO11n-cls**
+> `species_effnetv2s.onnx` on [Hugging Face](https://huggingface.co/niketKorgaonkar/sarpa-raksha-models). The paper
+> reports 90.4% top-1 for it, but that run's evaluation outputs aren't available, so the app does **not** use it. The deployed species model is **YOLO11n-cls**
 > (`species.onnx`, 83.6% accuracy / 0.807 macro-F1; trained with `src/train_species_v2.py`).
 > To deploy a retrained model, upload it to the HF repo and update the preprocessing in
 > `app/sarpa-raksha/frontend/src/onnxInfer.js` to match (this notebook's export: resize 256, crop 224, `/255`,

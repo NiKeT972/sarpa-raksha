@@ -32,7 +32,8 @@ no image leaves the device.
 | `species_classes.json` | - | Class names for `species.onnx`, in output order | - | - |
 | `species_effnetv2s.onnx` | EfficientNetV2-S (timm), ~81 MB | Snake species, 15 classes (Colab retrain) | `image` float32 `[N, 3, 224, 224]` | `prob` softmax `[N, 15]` |
 
-`species_effnetv2s.onnx` is kept for reference only. The app does not use it, and its accuracy was not recorded.
+`species_effnetv2s.onnx` is kept for reference only. The paper reports 90.4% top-1 for this retrain, but its evaluation
+outputs are not available, so the app uses `species.onnx`, whose results below are reproducible.
 
 ## Preprocessing
 
@@ -132,7 +133,8 @@ print(classes[int(probs.argmax())], float(probs.max()))
 ## Project
 
 Sarpa Raksha, Group 65: Annesha Roy, Shrankhla Jawla, Niket Korgaonkar, Mahi Gupta. Guide: Prof. Poorva Agrawal,
-Department of CSBS, MPSTME, SVKM's NMIMS. Published at ICCTRDA 2026 (Springer LNNS).
+Department of CSBS, MPSTME, SVKM's NMIMS. Paper: *Sarpa Raksha: An Offline On-Device Snakebite Triage and Hospital
+Referral for Low-Connectivity Regions*, ICCTRDA 2026 (Springer LNNS).
 Code: https://github.com/NiKeT972/sarpa-raksha · Live app: https://sarpa-raksha.vercel.app
 
 ## License

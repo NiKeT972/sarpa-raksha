@@ -91,6 +91,10 @@ All numbers are on held-out data the models never trained on.
 
 Big Four recall (YOLO11n-cls): cobra 0.88, Russell's viper 0.89, saw-scaled viper 0.88, common krait 0.73.
 
+> **Note on the paper's number.** The paper reports 90.4% top-1 for a fully fine-tuned EfficientNetV2-S
+> (`species_effnetv2s.onnx` on Hugging Face). That run's evaluation outputs aren't in this repo, so the app ships
+> YOLO11n-cls, whose results above are reproducible from the code here.
+
 <img src="docs/images/species_confusion_matrix.png" alt="Species confusion matrix, YOLO11n-cls" width="620">
 
 ### Venomous vs non-venomous from a bite photo (58 test images)
@@ -226,7 +230,9 @@ scripts/             Windows launchers for the local demo
 
 ## Publication
 
-Published at **ICCTRDA 2026** (Springer, *Lecture Notes in Networks and Systems*).
+*Sarpa Raksha: An Offline On-Device Snakebite Triage and Hospital Referral for Low-Connectivity Regions.*
+A. Roy, S. Jawla, N. Korgaonkar, M. Gupta, P. Agrawal. **ICCTRDA 2026** (Springer, *Lecture Notes in Networks and
+Systems*), Paper ID 461.
 
 ## Team
 
