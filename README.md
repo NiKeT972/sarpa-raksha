@@ -3,7 +3,7 @@
 **A snakebite-emergency web app for India: on-device AI identifies the snake and checks the bite wound, then an SOS
 reaches the nearest hospital that has antivenom and an ambulance ready.**
 
-[**Live demo**](TODO-vercel-url) · [**Models on Hugging Face**](https://huggingface.co/niketKorgaonkar/sarpa-raksha-models) · Published at **ICCTRDA 2026 (Springer LNNS)**
+[**Live demo**](https://sarpa-raksha.vercel.app) · [**Models on Hugging Face**](https://huggingface.co/niketKorgaonkar/sarpa-raksha-models) · Published at **ICCTRDA 2026 (Springer LNNS)**
 
 > ⚠️ **Research prototype, not a medical device.** Do not use it to make medical decisions.
 > In a snakebite emergency in India, **call 108** and go to the nearest hospital.

@@ -133,7 +133,7 @@ print(classes[int(probs.argmax())], float(probs.max()))
 
 Sarpa Raksha, Group 65: Annesha Roy, Shrankhla Jawla, Niket Korgaonkar, Mahi Gupta. Guide: Prof. Poorva Agrawal,
 Department of CSBS, MPSTME, SVKM's NMIMS. Published at ICCTRDA 2026 (Springer LNNS).
-Code: https://github.com/NiKeT972/sarpa-raksha
+Code: https://github.com/NiKeT972/sarpa-raksha · Live app: https://sarpa-raksha.vercel.app
 
 ## License
 
