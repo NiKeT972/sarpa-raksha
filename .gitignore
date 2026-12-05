@@ -1,0 +1,50 @@
+# ---- Node / React ----
+node_modules/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel/
+
+# ---- secrets / local config ----
+.env
+.env.*
+!.env.example
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- datasets: only the hospital directory is tracked ----
+data/*
+!data/hospital_directory/
+
+# ---- model weights (published on Hugging Face: niketKorgaonkar/sarpa-raksha-models) ----
+*.pt
+*.pth
+*.onnx
+# questionnaire random forests + LBP/SVM baseline (scikit-learn joblib, 5-51 MB each): kept out of git
+*.joblib
+
+# ---- YOLO / training run artefacts ----
+runs/
+models/yolo/*/weights/
+models/yolo/*/train_batch*.jpg
+models/yolo/*/val_batch*.jpg
+*.tfevents.*
+*.log
+wandb/
+
+# ---- backend runtime state (recreated empty on start) ----
+app/sarpa-raksha/backend/data/sarpa-incidents.json
+app/sarpa-raksha/backend/data/sarpa-stock-reports.json
+app/sarpa-raksha/backend/uploads/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

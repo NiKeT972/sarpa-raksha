@@ -1,0 +1,10 @@
+# SnakeGuard AI — pipeline dependencies (versions verified working on Python 3.14)
+scikit-learn>=1.8
+pandas>=2.3
+numpy>=2.4
+joblib>=1.5
+ultralytics>=8.4
+torch>=2.11
+torchvision>=0.26
+matplotlib>=3.10
+pillow>=12.1
