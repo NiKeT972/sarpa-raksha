@@ -1,0 +1,120 @@
+{
+  "task": "venom_bite",
+  "test_size": 58,
+  "models": {
+    "LBP+SVM": {
+      "accuracy": 0.7414,
+      "macro": {
+        "precision": 0.3707,
+        "recall": 0.5,
+        "f1": 0.4257
+      },
+      "per_class": {
+        "NonVenomous": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 15
+        },
+        "Venomous": {
+          "precision": 0.7414,
+          "recall": 1.0,
+          "f1": 0.8515,
+          "support": 43
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "NonVenomous",
+          "Venomous"
+        ],
+        "rows_true_cols_pred": [
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            43
+          ]
+        ]
+      }
+    },
+    "EfficientNetV2-S": {
+      "accuracy": 0.8966,
+      "macro": {
+        "precision": 0.8651,
+        "recall": 0.8651,
+        "f1": 0.8651
+      },
+      "per_class": {
+        "NonVenomous": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 15
+        },
+        "Venomous": {
+          "precision": 0.9302,
+          "recall": 0.9302,
+          "f1": 0.9302,
+          "support": 43
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "NonVenomous",
+          "Venomous"
+        ],
+        "rows_true_cols_pred": [
+          [
+            12,
+            3
+          ],
+          [
+            3,
+            40
+          ]
+        ]
+      }
+    },
+    "YOLOv11n-cls": {
+      "accuracy": 0.8448,
+      "macro": {
+        "precision": 0.8098,
+        "recall": 0.7651,
+        "f1": 0.7828
+      },
+      "per_class": {
+        "NonVenomous": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6667,
+          "support": 15
+        },
+        "Venomous": {
+          "precision": 0.8696,
+          "recall": 0.9302,
+          "f1": 0.8989,
+          "support": 43
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "NonVenomous",
+          "Venomous"
+        ],
+        "rows_true_cols_pred": [
+          [
+            9,
+            6
+          ],
+          [
+            3,
+            40
+          ]
+        ]
+      }
+    }
+  }
+}

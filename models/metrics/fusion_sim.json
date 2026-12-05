@@ -1,0 +1,36 @@
+{
+  "n": 20000,
+  "seed": 42,
+  "tiers": [
+    0,
+    1,
+    2
+  ],
+  "tier_prior": [
+    0.45,
+    0.3,
+    0.25
+  ],
+  "accuracies": {
+    "questionnaire": 0.93,
+    "wound_venom": 0.897,
+    "species": 0.836
+  },
+  "policies": {
+    "A_best_single_questionnaire": {
+      "under_triage_pct": 2.71,
+      "over_triage_pct": 4.29,
+      "exact_pct": 93.0
+    },
+    "B_soft_averaged": {
+      "under_triage_pct": 4.39,
+      "over_triage_pct": 7.83,
+      "exact_pct": 87.78
+    },
+    "C_ormax": {
+      "under_triage_pct": 0.03,
+      "over_triage_pct": 18.47,
+      "exact_pct": 81.5
+    }
+  }
+}
