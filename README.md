@@ -64,7 +64,8 @@ flowchart LR
         P --> A["Accept"] --> C["Confirm ambulance"]
     end
 
-    C --> HC["Hospital console<br/>live case, photos, symptoms"]
+    B -. live case .-> HC["Hospital console<br/>photos, symptoms, Accept / Decline"]
+    HC -.-> A
     C --> OK([Victim: ✓ Connected<br/>hospital name + number])
 ```
 
